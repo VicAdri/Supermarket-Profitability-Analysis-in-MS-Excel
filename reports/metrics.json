@@ -1,0 +1,88 @@
+{
+  "transactions": 1000,
+  "rows_fixed_product_line": 1,
+  "period": "2019-01-01 to 2019-03-30",
+  "total_sales_incl_tax": 322966.75,
+  "total_cogs": 307587.38,
+  "total_gross_income": 15379.37,
+  "gross_margin_pct": 4.76,
+  "gross_income_equals_tax_column": true,
+  "avg_basket": 322.97,
+  "avg_rating": 6.97,
+  "corr_rating_gross_income": -0.036,
+  "gi_by_branch": {
+    "A": 5057.16,
+    "B": 5057.03,
+    "C": 5265.18
+  },
+  "gi_share_by_branch": {
+    "A": 32.9,
+    "B": 32.9,
+    "C": 34.2
+  },
+  "city_by_branch": {
+    "A": "Yangon",
+    "B": "Mandalay",
+    "C": "Naypyitaw"
+  },
+  "gi_by_customer_type": {
+    "Member": 7820.16,
+    "Normal": 7559.2
+  },
+  "gi_share_by_customer_type": {
+    "Member": 50.8,
+    "Normal": 49.2
+  },
+  "gi_by_gender": {
+    "Female": 7994.42,
+    "Male": 7384.94
+  },
+  "gi_share_by_gender": {
+    "Female": 52.0,
+    "Male": 48.0
+  },
+  "gi_by_product_line": {
+    "Electronic accessories": 2587.5,
+    "Fashion accessories": 2586.0,
+    "Food and beverages": 2673.56,
+    "Health and beauty": 2342.56,
+    "Home and lifestyle": 2564.85,
+    "Sports and travel": 2624.9
+  },
+  "gi_by_payment": {
+    "Cash": 5343.17,
+    "Credit card": 4798.43,
+    "Ewallet": 5237.77
+  },
+  "gi_by_month": {
+    "2019-01": 5537.71,
+    "2019-02": 4629.49,
+    "2019-03": 5212.17
+  },
+  "gi_by_weekday": {
+    "Fri": 2091.73,
+    "Mon": 1804.72,
+    "Sat": 2672.42,
+    "Sun": 2117.04,
+    "Thu": 2159.49,
+    "Tue": 2451.54,
+    "Wed": 2082.44
+  },
+  "transactions_by_weekday": {
+    "Sat": 164,
+    "Tue": 158,
+    "Wed": 143,
+    "Fri": 139,
+    "Thu": 138,
+    "Sun": 133,
+    "Mon": 125
+  },
+  "avg_basket_by_customer_type": {
+    "Member": 327.79,
+    "Normal": 318.12
+  },
+  "avg_basket_by_gender": {
+    "Female": 335.1,
+    "Male": 310.79
+  }
+}
